@@ -7,6 +7,7 @@ Mini Freefall is an open-source project that is freely available to everyone. If
 Your support is greatly appreciated and helps me continue working on Mini Freefall and future projects. Donations are entirely voluntary, and the project remains free to use.
 
 Donate via TipeeeStream
+https://www.tipeeestream.com/lucas-van-de-belt/
 
 Thank you for your support.
 
