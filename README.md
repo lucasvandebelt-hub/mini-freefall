@@ -1,43 +1,88 @@
-# 🚀 Mini-Freefall v1.0.0 — Initial Release
+# 🚀 Mini-Freefall
 
-Introducing Mini-Freefall, an open-source AI desktop assistant inspired by ChatGPT Skydive and powered by Google Gemini.
+Mini-Freefall is an open-source AI desktop assistant powered by Google Gemini and inspired by ChatGPT Skydive. It brings AI assistance to your desktop through a graphical interface.
 
-## 🔑 Google Gemini API Key Required
+Whether you're exploring AI, working on a project, or looking for an assistant you can run on your own computer, Mini-Freefall gives you a starting point.
 
-Mini-Freefall requires your own Google Gemini API key to function. An API key is not included with the download.
+## ✨ Getting started
 
-1. Visit https://aistudio.google.com/apikey
+Mini-Freefall runs locally on your computer and uses the Google Gemini API to provide AI responses. You'll need Python, the project dependencies, and your own Gemini API key.
+
+### Requirements
+
+- Windows
+- Python and `pip`
+- A Google account eligible to use the Gemini API
+- An internet connection
+
+### 1. Download Mini-Freefall
+
+Download the latest ZIP file from the **Releases** section of this repository.
+
+Right-click the ZIP file and select **Extract All**. Then open the extracted project folder containing `gui.py`.
+
+### 2. Open Command Prompt
+
+In the project folder, click the address bar at the top of Windows File Explorer. Type `cmd` and press **Enter**.
+
+Command Prompt will open directly in the project folder.
+
+### 3. Install dependencies
+
+Run the following command:
+
+```bash
+py -m pip install -r requirements.txt
+```
+
+### 4. Set up your Gemini API key
+
+Mini-Freefall requires your own Google Gemini API key. A key is not included with the download.
+
+1. Visit [Google AI Studio](https://aistudio.google.com/apikey).
 2. Sign in with an eligible Google account.
-3. Create your own API key.
-4. Configure the API key in Mini-Freefall.
-5. Launch the application using `py gui.py`.
+3. Create an API key.
+4. Configure the key in Mini-Freefall.
 
-Google Gemini API usage is subject to Google's eligibility requirements, rate limits and pricing. Free-tier usage may be available.
+> **Keep your API key private.** Never share it or upload it to GitHub.
 
-**Never share your API key or upload it to GitHub.**
+Google Gemini API usage is subject to Google's eligibility requirements, rate limits, and pricing. Free-tier usage may be available.
 
-### How to launch Mini-Freefall
+### 5. Launch Mini-Freefall
 
-1. Download `mini-freefall-V1.0.0.zip` from the Assets section below.
-2. Right-click the ZIP file and select **Extract All**.
-3. Open the extracted project folder containing `gui.py`.
-4. Click the address bar at the top of Windows File Explorer.
-5. Type `cmd` and press Enter. Command Prompt will open directly inside the project folder.
-6. Install the required dependencies using:
+Run:
 
-   `py -m pip install -r requirements.txt`
-
-7. Configure your Gemini API key if required.
-8. Launch Mini-Freefall using:
-
-   `py gui.py`
+```bash
+py gui.py
+```
 
 The Mini-Freefall interface should now appear on your desktop.
 
-## 🤝 Contributions
+## 🛠️ Troubleshooting
 
-Feedback, bug reports, suggestions, and open-source contributions are welcome!
+**The `py` command is not recognized.**  
+Check that Python is installed. You can download it from [python.org](https://www.python.org/downloads/).
 
-Mini-Freefall is an independent project inspired by ChatGPT Skydive and is not affiliated with OpenAI.
+**Dependencies fail to install.**  
+Make sure Command Prompt is open in the project folder containing `requirements.txt`, then try the installation command again.
+
+**The application cannot connect to Gemini.**  
+Check your internet connection and confirm that your API key is configured correctly. Google API eligibility requirements, rate limits, and pricing may also apply.
+
+## 🤝 Contributing
+
+Mini-Freefall is an open-source project, and contributions are welcome. You can help by reporting bugs, suggesting improvements, improving documentation, or contributing code.
+
+Please use the repository's **Issues** section for bug reports and suggestions.
+
+## 📣 Feedback
+
+Have an idea or found a problem? Open an issue and share the details. Feedback helps make Mini-Freefall better.
+
+## ℹ️ Disclaimer
+
+Mini-Freefall is an independent project inspired by ChatGPT Skydive. It is not affiliated with OpenAI or Google.
+
+---
 
 **This is just the beginning. 🚀**
