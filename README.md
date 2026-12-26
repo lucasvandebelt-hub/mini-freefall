@@ -1,3 +1,17 @@
+But first:
+
+Support Mini Freefall
+
+Mini Freefall is an open-source project that is freely available to everyone. If you appreciate the project and would like to support its continued development, you are welcome to make a donation.
+
+Your support is greatly appreciated and helps me continue working on Mini Freefall and future projects. Donations are entirely voluntary, and the project remains free to use.
+
+Donate via TipeeeStream
+
+Thank you for your support.
+
+— Lucas
+
 # 🚀 Mini-Freefall
 
 Mini-Freefall is an open-source AI desktop assistant powered by Google Gemini and inspired by ChatGPT Skydive. It brings AI assistance to your desktop through a graphical interface.
